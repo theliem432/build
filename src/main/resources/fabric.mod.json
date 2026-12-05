@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "builder",
+  "version": "${version}",
+  "name": "Builder",
+  "description": "Tu dong dat block theo schematic Litematica, kem GUI.",
+  "authors": ["Builder"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.builder.BuilderClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "litematica": "*",
+    "malilib": "*"
+  }
+}
